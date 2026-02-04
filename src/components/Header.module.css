@@ -1,0 +1,50 @@
+.logo{
+  height: 10vh;
+  margin-left: 50px;
+}
+.Header{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background:#186F5E;
+  padding:0  60px;
+
+}
+
+nav{
+  display: flex;
+  gap: 40px;
+  padding-left: 100px;
+  
+
+}
+.a{
+text-decoration: none;
+color: whitesmoke;
+}
+.btn{
+  color: white;
+  padding: 20px 15px;
+  border-radius:15px;
+  cursor: pointer;
+  display: flex;
+  gap: 30px;
+  align-items: center;
+
+}
+
+
+.icon{
+  padding: 10px 0 0 50px;
+  display: flex ;
+  gap: 10px;
+  align-items: center;
+}
+.span{
+  margin-left: 50rem;
+  padding: 10px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  cursor: pointer;
+}
